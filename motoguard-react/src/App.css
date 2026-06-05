@@ -1,0 +1,412 @@
+:root {
+  --mgBlue: #2563eb;
+  --mgBlueHover: #1d4ed8;
+  --mgBlueSoft: rgba(37, 99, 235, 0.12);
+  --mgShadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+  --mgShadowSoft: 0 10px 25px rgba(2, 6, 23, 0.08);
+}
+
+/* -------- Login (light) -------- */
+
+.loginScreen {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 18px;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8ff 100%);
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 18px;
+  box-shadow: var(--mgShadow);
+  padding: 22px;
+  text-align: left;
+}
+
+.loginBrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.loginLogo {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--mgBlueSoft);
+  color: var(--mgBlue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginTitle {
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -0.2px;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.loginSubtitle {
+  margin-top: 2px;
+  font-size: 13px;
+  color: rgba(15, 23, 42, 0.65);
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.loginField label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(15, 23, 42, 0.78);
+  margin-bottom: 8px;
+}
+
+.loginInputWrap {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 1px 0 rgba(2, 6, 23, 0.03);
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+  color: rgba(15, 23, 42, 0.75);
+}
+
+.loginInputWrap:focus-within {
+  border-color: rgba(37, 99, 235, 0.55);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+}
+
+.loginInputWrap input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.loginInputWrap input::placeholder {
+  color: rgba(15, 23, 42, 0.45);
+}
+
+.loginButton {
+  margin-top: 6px;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.1px;
+  background: var(--mgBlue);
+  color: #ffffff;
+  box-shadow: var(--mgShadowSoft);
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, box-shadow 120ms ease,
+    opacity 120ms ease;
+}
+
+.loginButton:hover {
+  background: var(--mgBlueHover);
+  transform: translateY(-1px);
+}
+
+.loginButton:active {
+  transform: translateY(0px);
+  box-shadow: 0 8px 18px rgba(2, 6, 23, 0.12);
+}
+
+.loginButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.loginHint {
+  font-size: 12px;
+  color: rgba(15, 23, 42, 0.55);
+  text-align: center;
+  margin-top: 2px;
+}
+
+/* -------- Dashboard (dark) -------- */
+
+.dashboardScreen {
+  min-height: 100svh;
+  background: radial-gradient(
+      1000px 500px at 20% 0%,
+      rgba(59, 130, 246, 0.18),
+      transparent 55%
+    ),
+    linear-gradient(180deg, #0b1220 0%, #070b14 100%);
+  color: rgba(255, 255, 255, 0.88);
+  padding: 20px 18px 26px;
+  text-align: left;
+}
+
+.dashboardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(10px);
+}
+
+.dashboardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: #ffffff;
+  line-height: 1.15;
+}
+
+.dashboardTag {
+  margin-top: 2px;
+  font-size: 12px;
+  color: rgba(226, 232, 240, 0.7);
+}
+
+.logoutButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(2, 6, 23, 0.35);
+  color: rgba(255, 255, 255, 0.92);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease, transform 120ms ease;
+}
+
+.logoutButton:hover {
+  background: rgba(2, 6, 23, 0.5);
+  border-color: rgba(148, 163, 184, 0.32);
+  transform: translateY(-1px);
+}
+
+.logoutButton:active {
+  transform: translateY(0px);
+}
+
+.dashboardMain {
+  margin-top: 18px;
+  display: grid;
+  gap: 18px;
+}
+
+.sosSection {
+  display: flex;
+  justify-content: center;
+}
+
+.sosButton {
+  width: min(520px, 100%);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.95), rgba(220, 38, 38, 0.95));
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 14px 16px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  cursor: pointer;
+  box-shadow: 0 18px 40px rgba(239, 68, 68, 0.18);
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  align-items: center;
+  row-gap: 2px;
+  column-gap: 12px;
+  text-align: left;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+
+.sosButton:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+.sosButton:active {
+  transform: translateY(0px);
+}
+
+.sosIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sosSub {
+  grid-column: 2 / 3;
+  font-size: 12px;
+  font-weight: 650;
+  color: rgba(255, 255, 255, 0.82);
+  margin-top: -2px;
+}
+
+.dashGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 960px) {
+  .dashGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dashCard {
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(10px);
+  padding: 14px 14px 14px;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.25);
+}
+
+.dashCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.dashCardIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(37, 99, 235, 0.16);
+  color: rgba(147, 197, 253, 0.95);
+  flex: 0 0 auto;
+}
+
+.dashCardTitle {
+  font-size: 14px;
+  font-weight: 750;
+  letter-spacing: -0.15px;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.dashCardBody {
+  color: rgba(226, 232, 240, 0.78);
+  font-size: 13px;
+}
+
+.dashStat {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.dashStatLabel {
+  color: rgba(226, 232, 240, 0.62);
+}
+
+.dashStatValue {
+  font-weight: 750;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.dashMeta {
+  margin-top: 10px;
+  color: rgba(226, 232, 240, 0.62);
+}
+
+.dashSplit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.dashPill {
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  background: rgba(2, 6, 23, 0.25);
+  padding: 10px 10px;
+}
+
+.dashPillLabel {
+  font-size: 12px;
+  color: rgba(226, 232, 240, 0.62);
+}
+
+.dashPillValue {
+  margin-top: 2px;
+  font-size: 16px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.dashList {
+  display: grid;
+  gap: 10px;
+}
+
+.dashListRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.dashListKey {
+  color: rgba(226, 232, 240, 0.62);
+}
+
+.dashListVal {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 650;
+}
+
+.secondaryButton {
+  margin-top: 12px;
+  width: 100%;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(37, 99, 235, 0.16);
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 120ms ease, transform 120ms ease, border-color 120ms ease;
+}
+
+.secondaryButton:hover {
+  background: rgba(37, 99, 235, 0.22);
+  border-color: rgba(147, 197, 253, 0.25);
+  transform: translateY(-1px);
+}
+
+.secondaryButton:active {
+  transform: translateY(0px);
+}
+
+.ok {
+  color: rgba(74, 222, 128, 0.95);
+}
